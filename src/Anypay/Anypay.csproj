@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>netstandard2.0;net8.0</TargetFrameworks>
+    <RootNamespace>Anypay</RootNamespace>
+    <AssemblyName>Anypay</AssemblyName>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IsPackable>true</IsPackable>
+
+    <!-- "Anypay" on nuget.org belongs to an unrelated project. -->
+    <PackageId>Anypayx</PackageId>
+    <Title>Anypay for .NET</Title>
+    <Description>C# client for the Anypay API and its com.anypayx CloudEvents. Pre-release skeleton; the full client is generated from anypay-spec.</Description>
+    <PackageTags>anypay;anypayx;payments;bitcoin;stablecoin;cloudevents;sdk</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="../../docs/assets/nuget-readme.md" Pack="true" PackagePath="README.md" />
+    <None Include="../../docs/assets/icon.png" Pack="true" PackagePath="icon.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Anypay.Tests" />
+  </ItemGroup>
+
+</Project>
