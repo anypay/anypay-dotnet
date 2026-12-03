@@ -1,0 +1,16 @@
+bin/
+obj/
+artifacts/
+TestResults/
+*.user
+*.suo
+.vs/
+.idea/
+*.nupkg
+*.snupkg
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pfx
+*.snk
